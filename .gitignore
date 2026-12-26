@@ -1,1 +1,4 @@
-outputs/__pycache__/out/node_modules/
+outputs/
+__pycache__/
+out/
+node_modules/
